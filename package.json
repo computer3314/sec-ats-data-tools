@@ -1,0 +1,1 @@
+{"name":"sec-ats-data-tools","version":"0.1.0","type":"module","bin":{"sec-ats-data-tools":"src/index.js"},"scripts":{"start":"node src/index.js","start:http":"node src/http.js","build":"echo no-build-needed"},"engines":{"node":">=18"}}

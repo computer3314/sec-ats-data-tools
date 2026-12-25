@@ -1,0 +1,8 @@
+version: 1
+name: sec-ats-data-tools
+description: SEC EDGAR filings (10-K/10-Q/8-K) and multi-ATS job postings (Greenhouse, Lever, Ashby, Workable) from official public APIs, unified schema.
+runtime: typescript
+entry: src/index.js
+startCommand:
+  type: stdio
+  command: node src/index.js
